@@ -1,0 +1,20 @@
+[project]
+name = "policy-assistant"
+version = "0.1.0"
+description = "Policy & Underwriting Assistant using Local LLM"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "llama-cpp-python>=0.2.0",
+    "requests>=2.28.0",
+]
+
+[project.optional-dependencies]
+ollama = ["ollama>=0.1.0"]
+
+[project.scripts]
+policy-assistant = "main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

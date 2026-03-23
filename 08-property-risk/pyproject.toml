@@ -1,0 +1,18 @@
+[project]
+name = "property-risk"
+version = "0.1.0"
+description = "Property Risk Assessment Tool for Insurance"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "opencv-python>=4.8.0",
+    "numpy>=1.24.0",
+    "pillow>=10.0.0",
+]
+
+[project.scripts]
+property-risk = "main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
